@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Apa yang dimaksud dengan sistem barter?",
+    "opsi": [
+      "Menukar barang dengan uang tunai",
+      "Menukar barang dengan barang lain tanpa menggunakan uang",
+      "Menjual barang kepada pedagang",
+      "Meminjam uang dari bank"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Barter adalah sistem perdagangan kuno di mana orang menukar barang langsung dengan barang lain tanpa menggunakan uang sebagai perantara. Misalnya, menukar beras dengan ikan atau kain dengan sayuran."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Apa kelemahan utama dari sistem barter?",
+    "opsi": [
+      "Transaksi menjadi lebih mudah",
+      "Tidak memerlukan uang",
+      "Sulit menemukan orang yang membutuhkan barang yang kita miliki",
+      "Semua barang memiliki nilai yang sama"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Kelemahan utama barter adalah kesulitan menemukan orang yang membutuhkan barang kita dan sekaligus memiliki barang yang kita butuhkan. Ini disebut 'double coincidence of wants' (kebetulan ganda atas keinginan)."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Fungsi asli uang sebagai alat tukar artinya...",
+    "opsi": [
+      "Uang digunakan untuk menabung di bank",
+      "Uang digunakan untuk membeli dan menjual barang atau jasa",
+      "Uang digunakan untuk membayar pajak",
+      "Uang digunakan untuk mengukur jarak"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Fungsi uang sebagai alat tukar memungkinkan seseorang membeli barang atau jasa yang diinginkan dengan memberikan uang kepada penjual. Ini adalah fungsi paling dasar dari uang yang menggantikan sistem barter."
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Uang berfungsi sebagai 'satuan nilai' maksudnya adalah...",
+    "opsi": [
+      "Uang digunakan untuk membayar hutang",
+      "Uang digunakan sebagai alat pengukur nilai suatu barang atau jasa",
+      "Uang dapat disimpan untuk masa depan",
+      "Uang diterima oleh semua orang"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Fungsi uang sebagai satuan nilai (standar nilai) berarti uang digunakan sebagai ukuran untuk menentukan harga barang dan jasa. Dengan uang, kita bisa membandingkan harga berbagai barang, misalnya sepatu seharga Rp250.000 lebih mahal dari sandal seharga Rp50.000."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Yang termasuk fungsi TURUNAN uang adalah...",
+    "opsi": [
+      "Alat tukar dan satuan nilai",
+      "Alat pembayaran dan penimbun kekayaan",
+      "Alat barter dan alat jual beli",
+      "Standar nilai dan standar hutang"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Fungsi turunan uang meliputi: alat pembayaran (bayar listrik, pajak), penunjuk harga, alat pembayaran hutang, dan penimbun kekayaan (tabungan). Fungsi ini berkembang dari fungsi asli uang."
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Uang Kartal diterbitkan oleh...",
+    "opsi": [
+      "Bank Swasta",
+      "Koperasi",
+      "Bank Indonesia (Bank Sentral)",
+      "Pemerintah Daerah"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Uang Kartal adalah uang yang diterbitkan oleh Bank Indonesia sebagai Bank Sentral. Uang kartal terdiri dari uang kertas dan uang logam yang kita gunakan sehari-hari, dan memiliki kekuatan hukum yang sah di seluruh Indonesia."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Yang merupakan contoh Uang Giral adalah...",
+    "opsi": [
+      "Uang kertas Rp100.000",
+      "Koin Rp500",
+      "Cek dan bilyet giro",
+      "Uang emas"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Uang Giral adalah alat pembayaran yang diterbitkan oleh bank umum dalam bentuk simpanan, bukan uang fisik. Contohnya adalah cek, bilyet giro, dan saldo rekening giro yang dapat dipindahbukukan."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Mata uang Euro berlaku di kawasan...",
+    "opsi": [
+      "Asia",
+      "Amerika",
+      "Eropa",
+      "Afrika"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Euro adalah mata uang bersama yang digunakan oleh sebagian besar negara anggota Uni Eropa. Euro termasuk uang regional karena hanya berlaku di kawasan Eropa, bukan di seluruh dunia."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Dollar AS (USD) termasuk jenis mata uang...",
+    "opsi": [
+      "Uang lokal",
+      "Uang regional",
+      "Uang internasional",
+      "Uang kartal"
+    ],
+    "jawaban": 2,
+    "pembahasan": "Dollar Amerika Serikat (USD) adalah mata uang internasional yang digunakan sebagai cadangan devisa oleh banyak negara. USD diterima di hampir semua negara di dunia untuk perdagangan internasional."
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Syarat uang 'Acceptability' artinya...",
+    "opsi": [
+      "Uang harus mudah dibawa",
+      "Uang harus dapat diterima oleh semua pihak dalam masyarakat",
+      "Uang harus tahan lama",
+      "Uang harus dapat dibagi-bagi"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Acceptability (dapat diterima) berarti uang harus diterima dan dipercaya oleh semua anggota masyarakat sebagai alat tukar yang sah. Tanpa kepercayaan masyarakat, uang tidak akan berfungsi dengan baik."
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Syarat uang 'Portability' artinya uang harus...",
+    "opsi": [
+      "Tahan lama dan tidak mudah rusak",
+      "Mudah dibawa ke mana-mana",
+      "Dapat disimpan dalam waktu lama",
+      "Dapat dibagi menjadi pecahan kecil"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Portability (kemudahan dibawa) berarti uang harus ringan dan mudah dibawa kemana-mana. Uang kertas dirancang tipis dan ringan, sedangkan uang logam dibuat dalam ukuran yang praktis agar mudah disimpan di saku atau dompet."
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Syarat uang 'Durability' berarti uang harus...",
+    "opsi": [
+      "Mudah dipalsukan",
+      "Tahan lama dan tidak mudah rusak",
+      "Bernilai rendah",
+      "Hanya diterima di satu daerah"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Durability (ketahanan) berarti uang harus terbuat dari bahan yang tahan lama sehingga tidak mudah robek, rusak, atau aus meskipun digunakan berkali-kali dalam transaksi sehari-hari."
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Syarat uang 'Divisibility' berarti uang...",
+    "opsi": [
+      "Harus dibagi secara merata",
+      "Dapat dipecah menjadi satuan lebih kecil tanpa kehilangan nilai",
+      "Harus bernilai sama di semua daerah",
+      "Tidak dapat dipindahtangankan"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Divisibility (dapat dibagi) berarti uang dapat dipecah-pecah menjadi satuan yang lebih kecil tanpa kehilangan nilainya secara keseluruhan. Contoh: uang Rp100.000 memiliki nilai yang sama dengan 10 lembar Rp10.000."
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Perbedaan utama uang kartal dan uang giral adalah...",
+    "opsi": [
+      "Uang kartal diterbitkan bank umum, uang giral oleh Bank Indonesia",
+      "Uang kartal berbentuk fisik, uang giral tidak berwujud fisik",
+      "Uang kartal hanya untuk pembayaran besar",
+      "Keduanya diterbitkan oleh lembaga yang sama"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Perbedaan utama adalah: Uang Kartal diterbitkan Bank Indonesia dalam bentuk fisik (uang kertas dan koin) yang digunakan sehari-hari. Uang Giral diterbitkan bank umum dalam bentuk simpanan (cek, giro) yang tidak berwujud fisik."
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Fungsi uang sebagai 'Penimbun Kekayaan' maksudnya adalah...",
+    "opsi": [
+      "Uang hanya digunakan untuk membeli emas",
+      "Uang dapat disimpan sebagai tabungan untuk digunakan di masa depan",
+      "Uang digunakan untuk membayar semua hutang",
+      "Uang digunakan sebagai jaminan pinjaman"
+    ],
+    "jawaban": 1,
+    "pembahasan": "Fungsi uang sebagai penimbun kekayaan berarti uang dapat disimpan (ditabung) untuk digunakan di kemudian hari. Kita bisa menyimpan uang di bank atau di rumah untuk keperluan masa depan, berbeda dengan barter di mana barang bisa rusak jika disimpan terlalu lama."
+  }
+]

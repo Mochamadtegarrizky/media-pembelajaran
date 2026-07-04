@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "term": "Barter",
+    "definition": "Menukar barang dengan barang lain tanpa uang",
+    "emoji": "🔄",
+    "color": "#4F46E5"
+  },
+  {
+    "id": 2,
+    "term": "Uang Kartal",
+    "definition": "Diterbitkan oleh Bank Indonesia",
+    "emoji": "🏦",
+    "color": "#06B6D4"
+  },
+  {
+    "id": 3,
+    "term": "Dollar",
+    "definition": "Mata uang internasional milik Amerika Serikat",
+    "emoji": "🌐",
+    "color": "#22C55E"
+  },
+  {
+    "id": 4,
+    "term": "Euro",
+    "definition": "Mata uang regional kawasan Eropa",
+    "emoji": "🌍",
+    "color": "#EF4444"
+  },
+  {
+    "id": 5,
+    "term": "Divisibility",
+    "definition": "Mudah dibagi menjadi pecahan lebih kecil",
+    "emoji": "✂️",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 6,
+    "term": "Durability",
+    "definition": "Tidak mudah rusak dan tahan lama",
+    "emoji": "💪",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 7,
+    "term": "Portability",
+    "definition": "Mudah dibawa ke mana-mana",
+    "emoji": "👜",
+    "color": "#EC4899"
+  },
+  {
+    "id": 8,
+    "term": "Uang Giral",
+    "definition": "Alat bayar berupa cek dan bilyet giro",
+    "emoji": "💳",
+    "color": "#14B8A6"
+  },
+  {
+    "id": 9,
+    "term": "Acceptability",
+    "definition": "Dapat diterima oleh semua pihak",
+    "emoji": "🤝",
+    "color": "#F97316"
+  },
+  {
+    "id": 10,
+    "term": "Alat Tukar",
+    "definition": "Fungsi asli uang untuk membeli dan menjual barang",
+    "emoji": "💱",
+    "color": "#06B6D4"
+  }
+]

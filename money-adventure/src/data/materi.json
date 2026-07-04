@@ -1,0 +1,269 @@
+[
+  {
+    "id": 1,
+    "title": "Masa Sebelum Uang Ditemukan",
+    "subtitle": "Sistem Barter",
+    "emoji": "🤝",
+    "color": "#4F46E5",
+    "bgGradient": "from-indigo-500 to-purple-600",
+    "sections": [
+      {
+        "title": "Apa itu Barter?",
+        "icon": "🔄",
+        "content": "Barter adalah kegiatan tukar-menukar barang dengan barang lain tanpa menggunakan uang. Misalnya, menukar beras dengan ikan, atau menukar kain dengan sayuran.",
+        "highlight": "Barter = Barang ↔ Barang"
+      },
+      {
+        "title": "Mengapa Barter Digunakan?",
+        "icon": "🤔",
+        "content": "Pada zaman dahulu, manusia belum mengenal uang. Mereka memenuhi kebutuhan hidupnya dengan cara saling bertukar barang yang mereka miliki. Sistem ini digunakan karena setiap orang memiliki kelebihan barang tertentu.",
+        "highlight": "Manusia saling membantu memenuhi kebutuhan"
+      },
+      {
+        "title": "Kelebihan Barter",
+        "icon": "✅",
+        "content": "Sistem barter memiliki beberapa kelebihan:",
+        "list": [
+          "Transaksi sederhana dan langsung",
+          "Tidak membutuhkan uang",
+          "Dapat mempererat hubungan antar masyarakat",
+          "Tidak ada risiko inflasi"
+        ]
+      },
+      {
+        "title": "Kelemahan Barter",
+        "icon": "❌",
+        "content": "Namun, barter juga memiliki banyak kelemahan:",
+        "list": [
+          "Sulit menemukan orang yang membutuhkan barang kita",
+          "Sulit menentukan nilai tukar yang adil",
+          "Beberapa barang tidak dapat dibagi",
+          "Tidak praktis untuk transaksi jarak jauh",
+          "Sulit menyimpan nilai kekayaan"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Fungsi Uang",
+    "subtitle": "Asli & Turunan",
+    "emoji": "💰",
+    "color": "#06B6D4",
+    "bgGradient": "from-cyan-500 to-blue-600",
+    "sections": [
+      {
+        "title": "Fungsi Asli Uang",
+        "icon": "⭐",
+        "content": "Fungsi asli uang adalah fungsi utama yang menjadi alasan uang diciptakan.",
+        "subsections": [
+          {
+            "title": "Sebagai Alat Tukar",
+            "icon": "🔄",
+            "content": "Uang digunakan untuk membeli dan menjual barang atau jasa. Dengan uang, kita tidak perlu mencari orang yang memiliki barang yang kita inginkan dan juga menginginkan barang yang kita miliki.",
+            "example": "Contoh: Membeli buku dengan uang Rp20.000"
+          },
+          {
+            "title": "Sebagai Satuan Nilai (Standar Nilai)",
+            "icon": "📏",
+            "content": "Uang digunakan sebagai alat pengukur nilai suatu barang atau jasa. Dengan adanya uang, kita dapat membandingkan harga berbagai barang.",
+            "example": "Contoh: Harga sepatu = Rp250.000, harga tas = Rp150.000"
+          }
+        ]
+      },
+      {
+        "title": "Fungsi Turunan Uang",
+        "icon": "🌿",
+        "content": "Fungsi turunan adalah fungsi tambahan yang berkembang dari fungsi asli uang.",
+        "list_items": [
+          {
+            "icon": "💳",
+            "title": "Alat Pembayaran",
+            "desc": "Uang digunakan untuk membayar kewajiban seperti membayar pajak, listrik, dan sekolah"
+          },
+          {
+            "icon": "🏷️",
+            "title": "Penunjuk Harga",
+            "desc": "Uang membantu menunjukkan harga suatu barang kepada pembeli"
+          },
+          {
+            "icon": "📜",
+            "title": "Alat Pembayaran Hutang",
+            "desc": "Uang digunakan untuk melunasi hutang atau pinjaman"
+          },
+          {
+            "icon": "🏦",
+            "title": "Penimbun Kekayaan",
+            "desc": "Uang dapat disimpan sebagai tabungan untuk digunakan di masa depan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Jenis-Jenis Uang",
+    "subtitle": "Berbagai Klasifikasi",
+    "emoji": "🪙",
+    "color": "#FACC15",
+    "bgGradient": "from-yellow-500 to-orange-500",
+    "sections": [
+      {
+        "title": "Berdasarkan Bahan",
+        "icon": "🧱",
+        "items": [
+          {
+            "name": "Uang Logam",
+            "icon": "🪙",
+            "desc": "Terbuat dari logam seperti emas, perak, tembaga, atau aluminium",
+            "examples": ["Koin Rp100", "Koin Rp500", "Koin Rp1.000"]
+          },
+          {
+            "name": "Uang Kertas",
+            "icon": "💵",
+            "desc": "Terbuat dari kertas khusus yang sulit dipalsukan",
+            "examples": ["Rp1.000", "Rp5.000", "Rp100.000"]
+          }
+        ]
+      },
+      {
+        "title": "Berdasarkan Nilai",
+        "icon": "⚖️",
+        "items": [
+          {
+            "name": "Uang Bernilai Penuh",
+            "icon": "💎",
+            "desc": "Nilai bahan sama dengan nilai nominal uang tersebut (uang logam emas murni)"
+          },
+          {
+            "name": "Uang Tidak Bernilai Penuh",
+            "icon": "📄",
+            "desc": "Nilai bahan lebih rendah dari nilai nominal (uang kertas modern)"
+          }
+        ]
+      },
+      {
+        "title": "Berdasarkan Lembaga Penerbit",
+        "icon": "🏛️",
+        "items": [
+          {
+            "name": "Uang Kartal",
+            "icon": "🏦",
+            "desc": "Diterbitkan oleh Bank Indonesia, terdiri dari uang logam dan uang kertas",
+            "color": "bg-blue-100 border-blue-300"
+          },
+          {
+            "name": "Uang Giral",
+            "icon": "💳",
+            "desc": "Diterbitkan oleh bank umum dalam bentuk simpanan (giro, cek, bilyet giro)",
+            "color": "bg-purple-100 border-purple-300"
+          }
+        ]
+      },
+      {
+        "title": "Berdasarkan Kawasan",
+        "icon": "🌍",
+        "items": [
+          {
+            "name": "Uang Lokal",
+            "icon": "🇮🇩",
+            "desc": "Berlaku di satu negara saja",
+            "examples": ["Rupiah (Indonesia)"]
+          },
+          {
+            "name": "Uang Regional",
+            "icon": "🌏",
+            "desc": "Berlaku di kawasan tertentu",
+            "examples": ["Euro (Eropa)"]
+          },
+          {
+            "name": "Uang Internasional",
+            "icon": "🌐",
+            "desc": "Berlaku di seluruh dunia sebagai mata uang cadangan",
+            "examples": ["Dollar AS (USD)"]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Uang Kartal vs Uang Giral",
+    "subtitle": "Perbandingan",
+    "emoji": "⚖️",
+    "color": "#22C55E",
+    "bgGradient": "from-green-500 to-emerald-600",
+    "tableData": {
+      "headers": ["Aspek", "Uang Kartal", "Uang Giral"],
+      "rows": [
+        ["Penerbit", "Bank Indonesia (Bank Sentral)", "Bank Umum / Bank Komersial"],
+        ["Bentuk", "Uang logam & uang kertas", "Rekening giro, cek, bilyet giro"],
+        ["Wujud", "Fisik (bisa dipegang)", "Tidak berwujud fisik"],
+        ["Penerimaan", "Diterima oleh semua pihak", "Hanya pihak tertentu yang mempercayai"],
+        ["Kekuatan Hukum", "Sah secara hukum (legal tender)", "Tidak memiliki kekuatan hukum langsung"],
+        ["Contoh", "Koin Rp500, kertas Rp50.000", "Cek, giro, transfer bank"],
+        ["Penggunaan", "Transaksi sehari-hari", "Transaksi bisnis besar"],
+        ["Risiko", "Bisa hilang atau rusak", "Lebih aman (tersimpan di bank)"]
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "title": "Syarat-Syarat Uang",
+    "subtitle": "7 Syarat Penting",
+    "emoji": "📋",
+    "color": "#EF4444",
+    "bgGradient": "from-red-500 to-pink-600",
+    "requirements": [
+      {
+        "term": "Acceptability",
+        "emoji": "🤝",
+        "meaning": "Dapat Diterima",
+        "desc": "Uang harus diterima dan dipercaya oleh semua pihak dalam masyarakat sebagai alat tukar yang sah.",
+        "example": "Rupiah diterima di seluruh Indonesia"
+      },
+      {
+        "term": "Ada Jaminan",
+        "emoji": "🛡️",
+        "meaning": "Dijamin Pemerintah",
+        "desc": "Uang harus dijamin oleh pemerintah atau lembaga yang berwenang agar masyarakat percaya.",
+        "example": "Rupiah dijamin oleh Bank Indonesia"
+      },
+      {
+        "term": "Stability of Value",
+        "emoji": "📊",
+        "meaning": "Nilai Stabil",
+        "desc": "Nilai uang harus relatif stabil agar dapat digunakan sebagai patokan harga barang dan jasa.",
+        "example": "Nilai rupiah dijaga agar tidak merosot tajam"
+      },
+      {
+        "term": "Storable",
+        "emoji": "🏦",
+        "meaning": "Dapat Disimpan",
+        "desc": "Uang harus dapat disimpan dalam jangka waktu lama tanpa mengalami kerusakan atau penurunan nilai.",
+        "example": "Uang kertas dapat disimpan bertahun-tahun"
+      },
+      {
+        "term": "Portability",
+        "emoji": "👜",
+        "meaning": "Mudah Dibawa",
+        "desc": "Uang harus mudah dibawa ke mana-mana agar memudahkan transaksi di berbagai tempat.",
+        "example": "Uang kertas ringan dan mudah dibawa"
+      },
+      {
+        "term": "Durability",
+        "emoji": "💪",
+        "meaning": "Tahan Lama",
+        "desc": "Uang harus terbuat dari bahan yang tahan lama sehingga tidak mudah rusak dalam penggunaan sehari-hari.",
+        "example": "Uang logam lebih tahan lama dari kertas"
+      },
+      {
+        "term": "Divisibility",
+        "emoji": "✂️",
+        "meaning": "Dapat Dibagi",
+        "desc": "Uang harus dapat dibagi menjadi pecahan-pecahan kecil tanpa kehilangan nilainya untuk memudahkan transaksi.",
+        "example": "Rp100.000 bisa dipecah menjadi Rp10.000 x 10"
+      }
+    ]
+  }
+]
